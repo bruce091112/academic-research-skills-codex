@@ -1,7 +1,7 @@
 {
   "name": "ars-codex",
   "version": "3.24.7",
-  "description": "ARS-Codex is the Codex-native sibling of Academic Research Skills for deep research, academic writing, manuscript review, protocol-driven study screening, research pipelines, and experiment planning.",
+  "description": "ARS-Codex 是 Academic Research Skills 的 Codex 版本，支援深入研究、學術寫作、論文審查、依計畫篩選文獻、研究流程及實驗規劃。",
   "author": {
     "name": "Imbad0202",
     "url": "https://github.com/Imbad0202"
@@ -25,8 +25,8 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "ARS-Codex",
-    "shortDescription": "Codex-native research, writing, review, and experiment workflows.",
-    "longDescription": "ARS-Codex is the Codex-native sibling of Academic Research Skills. It supports Socratic research scoping, literature and systematic reviews, protocol-driven study screening with blinded reviewers, IMRaD paper planning and drafting, manuscript revision coaching, peer-review simulation, citation and integrity checks, experiment planning, and staged research-to-paper workflows.",
+    "shortDescription": "研究、寫作、審查與實驗規劃工作流程。",
+    "longDescription": "ARS-Codex 是 Academic Research Skills 的 Codex 版本。支援以問答釐清研究問題、文獻與系統性回顧、依計畫由互不知道對方判斷的審查者篩選文獻、依 IMRaD 架構規劃與撰寫論文、論文修改指導、模擬同儕審查、引用與完整性查核、實驗規劃，以及分階段從研究到定稿。",
     "developerName": "Imbad0202",
     "category": "Research",
     "capabilities": [
@@ -38,9 +38,9 @@
     "privacyPolicyURL": "https://github.com/Imbad0202/academic-research-skills-codex/blob/main/SECURITY.md",
     "termsOfServiceURL": "https://github.com/Imbad0202/academic-research-skills-codex/blob/main/LICENSE",
     "defaultPrompt": [
-      "Plan my academic paper from rough research notes.",
-      "Review my manuscript like a journal reviewer.",
-      "Build a literature review and identify research gaps."
+      "根據我的研究筆記規劃論文。",
+      "像期刊審查委員一樣審查我的論文。",
+      "整理文獻回顧並找出研究缺口。"
     ],
     "brandColor": "#2563EB"
   }

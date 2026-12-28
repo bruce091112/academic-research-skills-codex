@@ -1,8 +1,8 @@
 interface:
   display_name: "ARS-Codex"
-  short_description: "Codex-native research workflows plus ars-* aliases"
+  short_description: "查文獻、寫論文、改論文、模擬審查，可用 ars-plan 等別名"
   brand_color: "#2563EB"
-  default_prompt: "Use $academic-research-suite with ars-plan to map my paper structure and missing evidence."
+  default_prompt: "使用 $academic-research-suite 的 ars-plan，幫我規劃論文架構並找出缺少的證據。"
 
 policy:
   allow_implicit_invocation: true

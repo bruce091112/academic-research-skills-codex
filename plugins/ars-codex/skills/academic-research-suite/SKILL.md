@@ -1,7 +1,7 @@
 ---
 name: academic-research-suite
 description: >
-  ARS-Codex research, writing, manuscript review, study screening, and experiments.
+  需要找文獻、做文獻回顧或撰寫論文時使用。幫你規劃與修改論文、依條件篩選文獻、在投稿或口試前模擬審查，也能規劃實驗，從研究一路做到定稿。
   Use for deep research, literature or systematic reviews, meta-analysis, research
   questions, drafts, revisions (edit part of my paper, 修改論文段落), roadmaps, abstracts, citations,
   integrity checks, peer review, research-to-paper. Screen records: sr-screener. Citation triggers:
